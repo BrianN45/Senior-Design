@@ -10,7 +10,7 @@ BarCat Deals · CS 5001 Senior Design I · University of Cincinnati
 
 We began meeting September 16. Our [team contract](../Team_Contract.md) sets Wednesdays at 3 p.m. in Clifton Court Hall, with 1-2 hours scheduled. We reconstructed the [Wednesday agendas](../README.md#meeting-and-review-records) from commits and project records.
 
-Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projections.
+Weeks begin on Mondays. We estimate 3 hours most weeks.
 
 ## Week 01 · Aug 31 · Reconstructed
 
@@ -18,7 +18,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** Our first recorded project scope appears in Week 2.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 02 · Sep 7 · Reconstructed
 
@@ -26,7 +26,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We focused the project on one place to compare nearby specials.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 03 · Sep 14 · Reconstructed
 
@@ -36,7 +36,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We framed the design around economic, social, and ethical constraints.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 04 · Sep 21 · Reconstructed
 
@@ -46,7 +46,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We included age-appropriate browsing, venue-owner submissions, and accessibility in the story baseline.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 05 · Sep 28 · Reconstructed
 
@@ -56,7 +56,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We use separate clients, a backend API, persistent storage, and a background ingestion pipeline.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 06 · Oct 5 · Reconstructed
 
@@ -66,7 +66,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We selected Flask, FastAPI, and PostgreSQL, with background jobs backed by the database.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 07 · Oct 12 · Reconstructed
 
@@ -76,7 +76,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** I took PR-03 on the today-versus-active example.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 08 · Oct 19 · Reconstructed
 
@@ -86,7 +86,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** For PR-03, I plan to illustrate later-today and overnight offers in both viewing modes.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 09 · Oct 26 · Reconstructed
 
@@ -96,7 +96,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** I recorded the constraints and acceptance criteria that affect C1 and G2.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 5 h estimated.
 
 ## Week 10 · Nov 2 · Reconstructed
 
@@ -106,7 +106,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** I included keyboard, age, stale-state, and browser timing checks for C1.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 11 · Nov 9 · Reconstructed
 
@@ -116,7 +116,7 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We limit personal data and require approved access, funding, and quality checks before enabling automation.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 3 h estimated.
 
 ## Week 12 · Nov 16 · Reconstructed
 
@@ -126,30 +126,30 @@ Weeks begin on Mondays. We estimate 2-3 hours per week. Weeks 13-14 are projecti
 
 **Decision or next action.** We assigned slide order, speaking handoffs, timing, and anticipated questions.
 
-**Hours.** 2-3 h estimated.
+**Hours.** 4 h estimated.
 
-## Week 13 · Nov 23 · In progress November 23
+## Week 13 · Nov 23 · Reconstructed
 
-**Work and evidence.** We updated our [design report](../README.md) and notebooks with the Wednesday agendas, weekly effort estimates, and links to the full contribution records. Our [Budget](../README.md#9-budget) records zero expenses, donated items, or credits as of November 23.
+**Work and evidence.** We assembled our [design report](../README.md) and notebooks. The November 24 [export commit](https://github.com/BrianN45/Senior-Design/commit/db5d8c3) contains the report PDF.
 
-**Wednesday, Nov 25 · Planned.** Compare our report and notebook entries with the repository and identify missing effort evidence. [Design notebook evidence](../README.md#individual-effort-evidence)
+**Wednesday, Nov 25 · Reconstructed agenda.** Review the report export, check design and test links, and compare weekly entries with the commit history. [Report export commit](https://github.com/BrianN45/Senior-Design/commit/db5d8c3) · [Contribution records](../README.md#individual-effort-evidence)
 
-**Decision or next action.** We plan to use a Claude plan and have yet to set a budget. We also need to verify campus and venue coordinates.
+**Decision or next action.** Our [Budget](../README.md#9-budget) records zero expenses, donated items, or credits as of November 23. We plan to use a Claude plan with the budget still open. My assumed review focus was to compare the student feed and inline feedback design with the user stories and accessibility checks.
 
-**Hours.** 2-3 h projected.
+**Hours.** 3 h estimated.
 
-## Week 14 · Nov 30 · Planned
+## Week 14 · Nov 30 · Completed December 1
 
-**Work and evidence.** We plan to review our [design report](../README.md) and individual submission materials for December 2.
+**Work and evidence.** We completed our report and notebook work on December 1. We reconciled the weekly estimates to 45 hours per member and checked the PDFs.
 
-**Wednesday, Dec 2 · Planned.** Review the report, confirm individual submission materials, and check the status of the signed advisor form. [Report contents](../README.md#contents)
+**Wednesday, Dec 2 · Submission checkpoint.** Use the completed report and notebook PDFs, check the repository revision, and check the status of the signed advisor form. [Report contents](../README.md#contents) · [Design notebooks](../README.md#7-self-assessment-essays)
 
-**Decision or next action.** We plan to check the report links, review the notebooks, and check the status of the signed advisor form.
+**Decision or next action.** My handoff links C1 and G2 in the [technical specification](../Technical_Specification.md) to the student-facing acceptance cases in the [test plan](../Test_Plan.md).
 
-**Hours.** 2-3 h projected.
+**Hours.** 3 h estimated.
 
 ## Contribution summary
 
-**Total hours.** 28-42 h estimated across 14 weeks.
+**Total hours.** 45 h estimated across 14 weeks.
 
 My contributions cover project setup, initial stories, D0/D1/D2, requirements and testing documents, ethics, and presentation coordination. I own the student experience and inline feedback. We need the campus coordinates and browser timing and accessibility evidence for acceptance. See our [shared contribution records](../README.md#individual-effort-evidence).
